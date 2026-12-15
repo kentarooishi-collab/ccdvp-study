@@ -1,11 +1,12 @@
 # CCDV-P 問題演習
 
-Claude Certified Developer – Professional（CCDV-P）の学習用の練習問題アプリです。GitHub Pages で公開しています。
+Claude Certified Developer – Professional（CCDV-P）の学習用の練習問題アプリです。GitHub Pages（ https://kentarooishi-collab.github.io/ccdvp-study/ ）で公開しています。
 
-- 練習問題 120問（8領域・25スキル。単一選択と複数選択）
+- 練習問題 120問（8領域・25スキル。単一選択と複数選択、選択肢シャッフル対応）
 - 模擬試験（70問・120分、領域の配点どおりに出題）
 - 領域別・スキル別の練習、成績表、苦手の復習
-- 解答の記録は、閲覧者のブラウザにだけ保存されます
+- 誤答・認知傾向の分析機能（初回正答率と復習後正答率の分離、過去に選択した回答と正解の対比一覧、履歴を変更しない閲覧専用モード、8種の誤答理由タグ・思考メモ、AI分析用JSON出力・プロンプトコピー）
+- 解答の記録・メモは、閲覧者のブラウザ（`localStorage`）にだけ保存されます（既存の履歴も保持されます）
 
 ## 注意
 
